@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d7ebfa">
+  <meta name="description" content="Compare same-day suitability scores for nine outdoor activities in Hong Kong, from running and cycling to outdoor badminton.">
+  <title>Skyplan · Hong Kong Outdoor Planner</title>
+  <link rel="icon" href="assets/skyplan.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="explore.css">
+  <script defer src="icons.js"></script>
+  <script defer src="model.js"></script>
+  <script defer src="explore.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="sky-backdrop" aria-hidden="true"></div>
+  <header class="header">
+    <div class="header-inner layout">
+      <a class="brand" href="#planner" data-view="planner" aria-label="Skyplan">
+        <img src="assets/skyplan.svg" width="42" height="42" alt="">
+        <span><strong>Skyplan<span class="brand-dot">.</span></strong><small id="brand-subtitle">HONG KONG OUTDOORS</small></span>
+      </a>
+      <nav class="navigation" id="navigation" aria-label="Main navigation"></nav>
+      <div class="header-actions">
+        <button type="button" class="glass source-button" id="source-button" data-action="sources"></button>
+        <button type="button" class="glass locale-button" id="locale-button" data-action="language"></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="layout" tabindex="-1">
+    <section id="hero" class="hero" aria-labelledby="hero-title"></section>
+    <div id="weather-alert" class="weather-alert" hidden></div>
+    <div id="planner">
+      <div class="planner-grid">
+        <aside id="controls" class="glass panel controls" aria-labelledby="controls-title"></aside>
+        <div id="weather-dashboard" class="weather-dashboard">
+          <section id="forecast" class="glass panel forecast-panel" aria-labelledby="forecast-title"></section>
+          <section id="activities" class="activity-section" aria-labelledby="activities-title"></section>
+          <section id="metrics" class="metrics-section" aria-labelledby="metrics-title"></section>
+        </div>
+      </div>
+    </div>
+    <div id="secondary" class="secondary-view" hidden></div>
+  </main>
+  <footer class="layout footer" id="footer"></footer>
+  <p class="sr-only" id="announcement" role="status"></p>
+  <dialog id="detail-dialog" class="dialog glass"></dialog>
+  <noscript>Skyplan needs JavaScript to calculate outdoor scores. 晴行需要 JavaScript 計算戶外活動評分。</noscript>
+</body>
+</html>

@@ -1,0 +1,14 @@
+date,location,max_temp,humidity,rain_level,wind_force,aqhi
+2026-08-12,Central & Western,33,88,Medium,4,6
+2026-08-19,Sha Tin,34,90,High,5,7
+2026-08-25,Eastern,32,85,Medium Low,3,5
+2026-09-05,Tai Po,31,82,Low,3,4
+2026-09-14,Central & Western,30,80,Medium,4,5
+2026-09-22,Tuen Mun,31,78,Low,4,6
+2026-10-03,Tung Chung,28,74,Low,3,4
+2026-10-11,Central & Western,27,72,Low,3,3
+2026-10-18,Sha Tin,26,68,Low,2,3
+2026-10-25,Eastern,25,70,Medium Low,4,4
+2026-11-01,Tai Po,24,65,Low,3,3
+2026-11-08,Central & Western,23,62,Low,4,3
+2026-11-15,Tuen Mun,22,60,Low,5,4

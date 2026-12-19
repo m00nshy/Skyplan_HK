@@ -1,0 +1,250 @@
+{
+  "generalSituation": "The northeast monsoon will bring generally fine and very dry weather to Guangdong in the next couple of days. It will be cool in the morning over the region with rather large temperature difference between day and night. With the monsoon moderating in the latter part of this week, temperatures will rise over the region. Under the influence of upper-air disturbances, it will be cloudier with a few showers over southern China over the weekend. The weather will be relatively humid over the coastal areas early next week. Another surge of the northeast monsoon will affect the coast of Guangdong midweek next week. Besides, Tropical Cyclone Cempaka will move across the seas south of Japan in the next couple of days, then evolve into an extratropical cyclone gradually.",
+  "weatherForecast": [
+    {
+      "forecastDate": "20261110",
+      "week": "Tuesday",
+      "forecastWind": "North to northeast force 4 to 5, occasionally force 6 offshore at first, up to force 8 on high ground.",
+      "forecastWeather": "Cool in the morning. Fine. Very dry during the day.",
+      "forecastMaxtemp": {
+        "value": 23,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 16,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 60,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 35,
+        "unit": "percent"
+      },
+      "ForecastIcon": 92,
+      "PSR": "Low"
+    },
+    {
+      "forecastDate": "20261111",
+      "week": "Wednesday",
+      "forecastWind": "Northeast force 4.",
+      "forecastWeather": "Fine and dry. Slightly cooler in the morning.",
+      "forecastMaxtemp": {
+        "value": 25,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 18,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 70,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 40,
+        "unit": "percent"
+      },
+      "ForecastIcon": 81,
+      "PSR": "Low"
+    },
+    {
+      "forecastDate": "20261112",
+      "week": "Thursday",
+      "forecastWind": "East to northeast force 4.",
+      "forecastWeather": "Mainly fine. Dry during the day.",
+      "forecastMaxtemp": {
+        "value": 27,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 22,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 80,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 55,
+        "unit": "percent"
+      },
+      "ForecastIcon": 51,
+      "PSR": "Low"
+    },
+    {
+      "forecastDate": "20261113",
+      "week": "Friday",
+      "forecastWind": "East force 4.",
+      "forecastWeather": "Sunny periods. One or two showers at night.",
+      "forecastMaxtemp": {
+        "value": 27,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 23,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 90,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 70,
+        "unit": "percent"
+      },
+      "ForecastIcon": 53,
+      "PSR": "Low"
+    },
+    {
+      "forecastDate": "20261114",
+      "week": "Saturday",
+      "forecastWind": "East force 4.",
+      "forecastWeather": "Mainly cloudy with a few showers.",
+      "forecastMaxtemp": {
+        "value": 27,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 24,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 95,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 75,
+        "unit": "percent"
+      },
+      "ForecastIcon": 62,
+      "PSR": "Medium"
+    },
+    {
+      "forecastDate": "20261115",
+      "week": "Sunday",
+      "forecastWind": "East force 3 to 4.",
+      "forecastWeather": "Mainly cloudy. One or two showers at first. Sunny intervals during the day.",
+      "forecastMaxtemp": {
+        "value": 28,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 24,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 90,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 75,
+        "unit": "percent"
+      },
+      "ForecastIcon": 52,
+      "PSR": "Low"
+    },
+    {
+      "forecastDate": "20261116",
+      "week": "Monday",
+      "forecastWind": "East to southeast force 3.",
+      "forecastWeather": "Mainly cloudy. One or two light rain patches and relatively low visibility in some areas in the morning and at night. Sunny intervals during the day.",
+      "forecastMaxtemp": {
+        "value": 29,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 25,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 95,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 75,
+        "unit": "percent"
+      },
+      "ForecastIcon": 54,
+      "PSR": "Low"
+    },
+    {
+      "forecastDate": "20261117",
+      "week": "Tuesday",
+      "forecastWind": "Light winds force 2 at first, becoming northeast force 4 to 5 later.",
+      "forecastWeather": "Mainly cloudy. One or two light rain patches and relatively low visibility in some areas at first. Sunny intervals during the day.",
+      "forecastMaxtemp": {
+        "value": 27,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 23,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 90,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 70,
+        "unit": "percent"
+      },
+      "ForecastIcon": 52,
+      "PSR": "Low"
+    },
+    {
+      "forecastDate": "20261118",
+      "week": "Wednesday",
+      "forecastWind": "North to northeast force 4, force 5 offshore.",
+      "forecastWeather": "Sunny intervals.",
+      "forecastMaxtemp": {
+        "value": 26,
+        "unit": "C"
+      },
+      "forecastMintemp": {
+        "value": 22,
+        "unit": "C"
+      },
+      "forecastMaxrh": {
+        "value": 85,
+        "unit": "percent"
+      },
+      "forecastMinrh": {
+        "value": 65,
+        "unit": "percent"
+      },
+      "ForecastIcon": 52,
+      "PSR": "Low"
+    }
+  ],
+  "updateTime": "2026-11-09T11:30:00+08:00",
+  "seaTemp": {
+    "place": "North Point",
+    "value": 27,
+    "unit": "C",
+    "recordTime": "2026-11-09T07:00:00+08:00"
+  },
+  "soilTemp": [
+    {
+      "place": "Hong Kong Observatory",
+      "value": 28.5,
+      "unit": "C",
+      "recordTime": "2026-11-09T07:00:00+08:00",
+      "depth": {
+        "unit": "metre",
+        "value": 0.5
+      }
+    },
+    {
+      "place": "Hong Kong Observatory",
+      "value": 29.3,
+      "unit": "C",
+      "recordTime": "2026-11-09T07:00:00+08:00",
+      "depth": {
+        "unit": "metre",
+        "value": 1
+      }
+    }
+  ]
+}

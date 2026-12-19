@@ -1,0 +1,17 @@
+{
+  "WMSGNL": {
+    "name": "Strong Monsoon Signal",
+    "code": "WMSGNL",
+    "actionCode": "ISSUE",
+    "issueTime": "2026-11-09T06:10:00+08:00",
+    "updateTime": "2026-11-09T06:10:00+08:00"
+  },
+  "WFIRE": {
+    "name": "Fire Danger Warning",
+    "code": "WFIRER",
+    "type": "Red",
+    "actionCode": "ISSUE",
+    "issueTime": "2026-11-09T06:10:00+08:00",
+    "updateTime": "2026-11-09T06:10:00+08:00"
+  }
+}
